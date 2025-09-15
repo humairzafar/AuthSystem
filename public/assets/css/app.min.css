@@ -13,4 +13,23 @@
         color: red !important;
         text-shadow: none;
     }
-
+    .profile-card{
+   background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5),   /* top overlay color */
+        rgba(0, 0, 0, 0.5)    /* bottom overlay color */
+    ), url('/assets/images/brands/bitbucket.png');
+    height: 300px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+.profile-details h2
+{
+    font-size:20px;
+    font-family: montserrat;
+    padding: 4px;
+    border-bottom: 1px solid gainsboro;
+    color:#000;
+}

@@ -78,9 +78,9 @@
                                             <label class="form-check-label" for="remember">Remember Me</label>
                                         </div>
 
-                                        <div class="mb-3">
-                                            <a href="">Forgot Password?</a>
-                                        </div>
+                                        <div class="mb-3 text-end">
+                                            <a href="{{ route('password.request') }}" class="text-decoration-underline">Forgot Password?</a>
+                                            </div>
 
                                         <button type="submit" class="btn btn-primary w-100">Login</button>
                                     </form>
@@ -89,7 +89,7 @@
                         </div>
 
                         <div class="mt-4 text-center">
-                            <p class="mb-0">Don't have an account ? <a href="" class="fw-semibold text-primary text-decoration-underline"> Signup </a></p>
+                            <p class="mb-0">Don't have an account ? <a href="{{ route('signup') }}" class="fw-semibold text-primary text-decoration-underline"> Signup </a></p>
                         </div>
                     </div>
                 </div>
